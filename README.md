@@ -24,7 +24,7 @@ The person managing logistics stops making calls and just watches a dashboard, s
 
 ## 2. Demo video (under 60 seconds)
 
-**[Watch the demo](https://youtube.com/shorts/b9T2XrsBO7M?si=wIV5iGA5S-mpny5J)**
+**[Watch the demo](https://youtube.com/shorts/d8C0PwwSmWc?si=F5WbpsjDjzQyoZY7)**
 
 The demo shows a live call: we trigger it from the dashboard, the agent talks to a driver who's running behind, gets the ETA and cargo status, scores the load as at-risk, and escalates to logistics — all visible on the dashboard in real time.
 
